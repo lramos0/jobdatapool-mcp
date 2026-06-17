@@ -1,0 +1,10 @@
+{
+  "name": "jobdatapool-mcp",
+  "version": "0.1.0",
+  "description": "Local MCP tools, resources, and prompts for JobDataPool listings and source metadata.",
+  "entry": "jobdatapool-mcp",
+  "language": "python",
+  "install": {
+    "pip": "jobdatapool-mcp"
+  }
+}
